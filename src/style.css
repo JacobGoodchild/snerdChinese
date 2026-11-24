@@ -273,3 +273,5 @@ button.part:hover { background: var(--bg); }
 @media (hover: none) {
   .icon-btn kbd, .hint { display: none; }
 }
+.site-nav { margin-left: -16px; }
+.site-nav a { color: var(--ink); }

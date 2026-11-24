@@ -1,0 +1,66 @@
+/* ---------- print area: on screen ---------- */
+.levels a.current { color: var(--ink); background: var(--line); }
+
+.print-home { max-width: 1120px; margin: 0 auto; padding: 24px 16px 64px; }
+.print-home h1 { font-size: 22px; font-weight: 600; letter-spacing: -0.02em; margin: 8px 0 6px; }
+.print-home h2 { font-size: 13px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 6px; }
+.lede { color: var(--muted); max-width: 60ch; margin: 0 0 24px; }
+.print-levels { list-style: none; padding: 0; margin: 0 0 40px; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; }
+.print-levels a {
+  display: flex; flex-direction: column; gap: 2px; text-decoration: none;
+  background: var(--tile); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px;
+}
+.print-levels a:hover { border-color: var(--line-strong); }
+.print-levels .lvl { font-weight: 600; font-size: 16px; }
+.print-levels .info { color: var(--muted); font-size: 13px; }
+.credits { border-top: 1px solid var(--line); padding-top: 16px; font-size: 13px; color: var(--muted); max-width: 70ch; }
+.credits a { color: var(--ink); text-underline-offset: 3px; text-decoration-color: var(--line-strong); }
+
+.print-btn {
+  font: inherit; font-size: 13px; color: var(--ink); background: var(--tile); cursor: pointer;
+  border: 1px solid var(--line-strong); border-radius: 6px; padding: 2px 12px; margin-left: 6px;
+}
+.print-btn:hover { background: var(--line); }
+
+/* Sheets on screen: A4-sized "paper" so the preview matches what prints. */
+.sheets { padding: 16px 16px 64px; display: flex; flex-direction: column; align-items: center; gap: 20px; overflow-x: auto; }
+.sheet {
+  width: 210mm; min-height: 297mm; padding: 10mm 12mm; flex: none;
+  background: #fff; color: #000; border: 1px solid var(--line); border-radius: 2px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* ---------- the sheet itself (shared by screen and print) ---------- */
+.sheet h1 { font-family: var(--ui); font-size: 10pt; font-weight: 600; margin: 0 0 2.5mm; color: #000; letter-spacing: 0; }
+.sheet table { width: 100%; border-collapse: collapse; table-layout: fixed; font-family: var(--ui); font-size: 8.5pt; color: #000; }
+.sheet col.c-no { width: 10mm; }
+.sheet col.c-zh { width: 22mm; }
+.sheet col.c-py { width: 38mm; }
+.sheet th, .sheet td {
+  border: 0.5pt solid #555; height: 5.2mm; padding: 0 1.8mm; line-height: 1;
+  white-space: nowrap; overflow: hidden; text-overflow: clip; vertical-align: middle; text-align: left;
+}
+.sheet th { font-weight: 600; font-size: 8.5pt; }
+.sheet td.s-no { text-align: center; }
+.sheet th:first-child { text-align: center; }
+.sheet td.s-zh { font-family: var(--zh); font-size: 11.5pt; }
+.sheet tr { break-inside: avoid; page-break-inside: avoid; }
+
+@media (max-width: 640px) {
+  .sheets { align-items: flex-start; padding: 12px 16px 48px; }
+}
+
+/* ---------- printing ---------- */
+@page { size: A4; margin: 0; }
+@media print {
+  html, body { background: #fff !important; color: #000; }
+  .top, .foot, .print-btn, .loading { display: none !important; }
+  .sheets { display: block; padding: 0; overflow: visible; }
+  .sheet {
+    width: auto; min-height: 0; height: 296mm; padding: 10mm 12mm; margin: 0;
+    border: 0; border-radius: 0; box-shadow: none; overflow: hidden;
+    break-after: page; page-break-after: always;
+  }
+  .sheet:last-child { break-after: auto; page-break-after: auto; }
+  .print-home { padding: 0; }
+}

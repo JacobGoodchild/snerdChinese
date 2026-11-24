@@ -1,0 +1,1807 @@
+{
+"level": 1,
+"title": "HSK 1",
+"source": "https://mandarinbean.com/new-hsk-1-word-list/",
+"words": [
+{
+"no": 1,
+"word": "爱",
+"pinyin": "ài",
+"translation": "to love"
+},
+{
+"no": 2,
+"word": "八",
+"pinyin": "bā",
+"translation": "eight"
+},
+{
+"no": 3,
+"word": "爸爸",
+"pinyin": "bàba",
+"translation": "dad"
+},
+{
+"no": 4,
+"word": "吧",
+"pinyin": "ba",
+"translation": "particle for suggestion, confirmation or hesitation"
+},
+{
+"no": 5,
+"word": "白天",
+"pinyin": "báitiān",
+"translation": "daytime"
+},
+{
+"no": 6,
+"word": "百",
+"pinyin": "bǎi",
+"translation": "hundred"
+},
+{
+"no": 7,
+"word": "半",
+"pinyin": "bàn",
+"translation": "half; (half, semi-)"
+},
+{
+"no": 8,
+"word": "包子",
+"pinyin": "bāozi",
+"translation": "steamed stuffed bun"
+},
+{
+"no": 9,
+"word": "杯子",
+"pinyin": "bēizi",
+"translation": "cup, glass"
+},
+{
+"no": 10,
+"word": "本",
+"pinyin": "běn",
+"translation": "measure word for books"
+},
+{
+"no": 11,
+"word": "边",
+"pinyin": "biān",
+"translation": "side; suffix indicating direction"
+},
+{
+"no": 12,
+"word": "病",
+"pinyin": "bìng",
+"translation": "illness, disease; to be ill"
+},
+{
+"no": 13,
+"word": "不",
+"pinyin": "bù",
+"translation": "not, no"
+},
+{
+"no": 14,
+"word": "不客气",
+"pinyin": "bú kèqi",
+"translation": "you’re welcome"
+},
+{
+"no": 15,
+"word": "不要",
+"pinyin": "búyào",
+"translation": "don’t, not want"
+},
+{
+"no": 16,
+"word": "菜",
+"pinyin": "cài",
+"translation": "vegetable, dish"
+},
+{
+"no": 17,
+"word": "茶",
+"pinyin": "chá",
+"translation": "tea"
+},
+{
+"no": 18,
+"word": "唱",
+"pinyin": "chàng",
+"translation": "to sing"
+},
+{
+"no": 19,
+"word": "超市",
+"pinyin": "chāoshì",
+"translation": "supermarket"
+},
+{
+"no": 20,
+"word": "车",
+"pinyin": "chē",
+"translation": "vehicle, car"
+},
+{
+"no": 21,
+"word": "吃",
+"pinyin": "chī",
+"translation": "to eat"
+},
+{
+"no": 22,
+"word": "出租车",
+"pinyin": "chūzūchē",
+"translation": "taxi"
+},
+{
+"no": 23,
+"word": "穿",
+"pinyin": "chuān",
+"translation": "to wear"
+},
+{
+"no": 24,
+"word": "打电话",
+"pinyin": "dǎ diànhuà",
+"translation": "to make a phone call"
+},
+{
+"no": 25,
+"word": "大",
+"pinyin": "dà",
+"translation": "big"
+},
+{
+"no": 26,
+"word": "大家",
+"pinyin": "dàjiā",
+"translation": "everyone"
+},
+{
+"no": 27,
+"word": "大学",
+"pinyin": "dàxué",
+"translation": "university"
+},
+{
+"no": 28,
+"word": "大学生",
+"pinyin": "dàxuéshēng",
+"translation": "university student"
+},
+{
+"no": 29,
+"word": "到",
+"pinyin": "dào",
+"translation": "to arrive"
+},
+{
+"no": 30,
+"word": "的",
+"pinyin": "de",
+"translation": "possessive or modifying particle"
+},
+{
+"no": 31,
+"word": "第",
+"pinyin": "dì",
+"translation": "prefix for ordinal numbers"
+},
+{
+"no": 32,
+"word": "弟弟",
+"pinyin": "dìdi",
+"translation": "younger brother"
+},
+{
+"no": 33,
+"word": "点",
+"pinyin": "diǎn",
+"translation": "measure word for small round things; (point, dot)"
+},
+{
+"no": 34,
+"word": "店",
+"pinyin": "diàn",
+"translation": "shop, store"
+},
+{
+"no": 35,
+"word": "电话",
+"pinyin": "diànhuà",
+"translation": "telephone, phone call"
+},
+{
+"no": 36,
+"word": "电脑",
+"pinyin": "diànnǎo",
+"translation": "computer"
+},
+{
+"no": 37,
+"word": "电视",
+"pinyin": "diànshì",
+"translation": "television"
+},
+{
+"no": 38,
+"word": "电影",
+"pinyin": "diànyǐng",
+"translation": "movie, film"
+},
+{
+"no": 39,
+"word": "电影院",
+"pinyin": "diànyǐngyuàn",
+"translation": "cinema"
+},
+{
+"no": 40,
+"word": "东西",
+"pinyin": "dōngxi",
+"translation": "thing, object"
+},
+{
+"no": 41,
+"word": "都",
+"pinyin": "dōu",
+"translation": "all, both"
+},
+{
+"no": 42,
+"word": "读",
+"pinyin": "dú",
+"translation": "to read"
+},
+{
+"no": 43,
+"word": "读书",
+"pinyin": "dúshū",
+"translation": "to read a book"
+},
+{
+"no": 44,
+"word": "对",
+"pinyin": "duì",
+"translation": "correct, right; to, toward, for; (to treat; pair)"
+},
+{
+"no": 45,
+"word": "对不起",
+"pinyin": "duìbuqǐ",
+"translation": "sorry"
+},
+{
+"no": 46,
+"word": "多",
+"pinyin": "duō",
+"translation": "many, much; to have more; how many, how much; (more, over)"
+},
+{
+"no": 47,
+"word": "多少",
+"pinyin": "duōshao",
+"translation": "how many, how much"
+},
+{
+"no": 48,
+"word": "儿子",
+"pinyin": "érzi",
+"translation": "son"
+},
+{
+"no": 49,
+"word": "二",
+"pinyin": "èr",
+"translation": "two"
+},
+{
+"no": 50,
+"word": "饭",
+"pinyin": "fàn",
+"translation": "cooked rice, meal"
+},
+{
+"no": 51,
+"word": "饭店",
+"pinyin": "fàndiàn",
+"translation": "restaurant"
+},
+{
+"no": 52,
+"word": "房间",
+"pinyin": "fángjiān",
+"translation": "room"
+},
+{
+"no": 53,
+"word": "非常",
+"pinyin": "fēicháng",
+"translation": "very, extremely"
+},
+{
+"no": 54,
+"word": "飞机",
+"pinyin": "fēijī",
+"translation": "airplane"
+},
+{
+"no": 55,
+"word": "分",
+"pinyin": "fēn",
+"translation": "minute; (to divide, to separate; component, part)"
+},
+{
+"no": 56,
+"word": "分钟",
+"pinyin": "fēnzhōng",
+"translation": "minute"
+},
+{
+"no": 57,
+"word": "高兴",
+"pinyin": "gāoxìng",
+"translation": "happy, glad"
+},
+{
+"no": 58,
+"word": "歌",
+"pinyin": "gē",
+"translation": "song"
+},
+{
+"no": 59,
+"word": "哥哥",
+"pinyin": "gēge",
+"translation": "older brother"
+},
+{
+"no": 60,
+"word": "个",
+"pinyin": "gè",
+"translation": "measure word for general objects"
+},
+{
+"no": 61,
+"word": "给",
+"pinyin": "gěi",
+"translation": "to give; (to, for)"
+},
+{
+"no": 62,
+"word": "公司",
+"pinyin": "gōngsī",
+"translation": "company"
+},
+{
+"no": 63,
+"word": "工作",
+"pinyin": "gōngzuò",
+"translation": "work; to work"
+},
+{
+"no": 64,
+"word": "狗",
+"pinyin": "gǒu",
+"translation": "dog"
+},
+{
+"no": 65,
+"word": "贵",
+"pinyin": "guì",
+"translation": "expensive"
+},
+{
+"no": 66,
+"word": "国",
+"pinyin": "guó",
+"translation": "country"
+},
+{
+"no": 67,
+"word": "还",
+"pinyin": "hái",
+"translation": "still, also; quite"
+},
+{
+"no": 68,
+"word": "孩子",
+"pinyin": "háizi",
+"translation": "child"
+},
+{
+"no": 69,
+"word": "汉语",
+"pinyin": "Hànyǔ",
+"translation": "Chinese language"
+},
+{
+"no": 70,
+"word": "汉字",
+"pinyin": "Hànzì",
+"translation": "Chinese character"
+},
+{
+"no": 71,
+"word": "好",
+"pinyin": "hǎo",
+"translation": "good; (well); (to be fond of)"
+},
+{
+"no": 72,
+"word": "好吃",
+"pinyin": "hǎochī",
+"translation": "delicious, tasty"
+},
+{
+"no": 73,
+"word": "好看",
+"pinyin": "hǎokàn",
+"translation": "good-looking"
+},
+{
+"no": 74,
+"word": "好听",
+"pinyin": "hǎotīng",
+"translation": "pleasant to listen to"
+},
+{
+"no": 75,
+"word": "好玩儿",
+"pinyin": "hǎowánr",
+"translation": "fun, amusing"
+},
+{
+"no": 76,
+"word": "号",
+"pinyin": "hào",
+"translation": "number; measure word for people, items"
+},
+{
+"no": 77,
+"word": "喝",
+"pinyin": "hē",
+"translation": "to drink"
+},
+{
+"no": 78,
+"word": "和",
+"pinyin": "hé",
+"translation": "and, with"
+},
+{
+"no": 79,
+"word": "很",
+"pinyin": "hěn",
+"translation": "very"
+},
+{
+"no": 80,
+"word": "后",
+"pinyin": "hòu",
+"translation": "behind, later"
+},
+{
+"no": 81,
+"word": "回",
+"pinyin": "huí",
+"translation": "to return; (measure word for times)"
+},
+{
+"no": 82,
+"word": "会",
+"pinyin": "huì",
+"translation": "can, to be able to"
+},
+{
+"no": 83,
+"word": "火车",
+"pinyin": "huǒchē",
+"translation": "train"
+},
+{
+"no": 84,
+"word": "鸡蛋",
+"pinyin": "jīdàn",
+"translation": "egg"
+},
+{
+"no": 85,
+"word": "几",
+"pinyin": "jǐ",
+"translation": "how many, a few"
+},
+{
+"no": 86,
+"word": "家",
+"pinyin": "jiā",
+"translation": "home, family; measure word for families; (suffix: specialist, -ist)"
+},
+{
+"no": 87,
+"word": "家人",
+"pinyin": "jiārén",
+"translation": "family member"
+},
+{
+"no": 88,
+"word": "见",
+"pinyin": "jiàn",
+"translation": "to see"
+},
+{
+"no": 89,
+"word": "件",
+"pinyin": "jiàn",
+"translation": "measure word for items"
+},
+{
+"no": 90,
+"word": "饺子",
+"pinyin": "jiǎozi",
+"translation": "dumpling"
+},
+{
+"no": 91,
+"word": "叫",
+"pinyin": "jiào",
+"translation": "to be called, to call; to make; (by)"
+},
+{
+"no": 92,
+"word": "姐姐",
+"pinyin": "jiějie",
+"translation": "older sister"
+},
+{
+"no": 93,
+"word": "今年",
+"pinyin": "jīnnián",
+"translation": "this year"
+},
+{
+"no": 94,
+"word": "今天",
+"pinyin": "jīntiān",
+"translation": "today"
+},
+{
+"no": 95,
+"word": "九",
+"pinyin": "jiǔ",
+"translation": "nine"
+},
+{
+"no": 96,
+"word": "觉得",
+"pinyin": "juéde",
+"translation": "to feel, to think"
+},
+{
+"no": 97,
+"word": "开",
+"pinyin": "kāi",
+"translation": "to open"
+},
+{
+"no": 98,
+"word": "开车",
+"pinyin": "kāichē",
+"translation": "to drive"
+},
+{
+"no": 99,
+"word": "看",
+"pinyin": "kàn",
+"translation": "to see, to look"
+},
+{
+"no": 100,
+"word": "看病",
+"pinyin": "kànbìng",
+"translation": "to see a doctor"
+},
+{
+"no": 101,
+"word": "看见",
+"pinyin": "kànjiàn",
+"translation": "to see"
+},
+{
+"no": 102,
+"word": "可以",
+"pinyin": "kěyǐ",
+"translation": "can, may; okay, fine"
+},
+{
+"no": 103,
+"word": "课",
+"pinyin": "kè",
+"translation": "class, lesson"
+},
+{
+"no": 104,
+"word": "口",
+"pinyin": "kǒu",
+"translation": "mouth; measure word for family members, bites"
+},
+{
+"no": 105,
+"word": "块",
+"pinyin": "kuài",
+"translation": "measure word for pieces, chunks, money"
+},
+{
+"no": 106,
+"word": "来",
+"pinyin": "lái",
+"translation": "to come"
+},
+{
+"no": 107,
+"word": "老师",
+"pinyin": "lǎoshī",
+"translation": "teacher"
+},
+{
+"no": 108,
+"word": "了",
+"pinyin": "le",
+"translation": "particle for completed action or change of state"
+},
+{
+"no": 109,
+"word": "冷",
+"pinyin": "lěng",
+"translation": "cold"
+},
+{
+"no": 110,
+"word": "里",
+"pinyin": "lǐ",
+"translation": "inside, in, mile"
+},
+{
+"no": 111,
+"word": "两",
+"pinyin": "liǎng",
+"translation": "two"
+},
+{
+"no": 112,
+"word": "零",
+"pinyin": "líng",
+"translation": "zero"
+},
+{
+"no": 113,
+"word": "六",
+"pinyin": "liù",
+"translation": "six"
+},
+{
+"no": 114,
+"word": "妈妈",
+"pinyin": "māma",
+"translation": "mom"
+},
+{
+"no": 115,
+"word": "吗",
+"pinyin": "ma",
+"translation": "question particle"
+},
+{
+"no": 116,
+"word": "买",
+"pinyin": "mǎi",
+"translation": "to buy"
+},
+{
+"no": 117,
+"word": "卖",
+"pinyin": "mài",
+"translation": "to sell"
+},
+{
+"no": 118,
+"word": "忙",
+"pinyin": "máng",
+"translation": "busy; to be busy"
+},
+{
+"no": 119,
+"word": "猫",
+"pinyin": "māo",
+"translation": "cat"
+},
+{
+"no": 120,
+"word": "没关系",
+"pinyin": "méi guānxi",
+"translation": "never mind, it’s okay"
+},
+{
+"no": 121,
+"word": "没事",
+"pinyin": "méishì",
+"translation": "to have nothing to do, it doesn’t matter"
+},
+{
+"no": 122,
+"word": "没有",
+"pinyin": "méiyǒu",
+"translation": "to not have; have not"
+},
+{
+"no": 123,
+"word": "妹妹",
+"pinyin": "mèimei",
+"translation": "younger sister"
+},
+{
+"no": 124,
+"word": "们",
+"pinyin": "men",
+"translation": "plural suffix for pronouns and nouns"
+},
+{
+"no": 125,
+"word": "米饭",
+"pinyin": "mǐfàn",
+"translation": "cooked rice"
+},
+{
+"no": 126,
+"word": "面包",
+"pinyin": "miànbāo",
+"translation": "bread"
+},
+{
+"no": 127,
+"word": "面条儿",
+"pinyin": "miàntiáor",
+"translation": "noodles"
+},
+{
+"no": 128,
+"word": "明年",
+"pinyin": "míngnián",
+"translation": "next year"
+},
+{
+"no": 129,
+"word": "明天",
+"pinyin": "míngtiān",
+"translation": "tomorrow"
+},
+{
+"no": 130,
+"word": "名字",
+"pinyin": "míngzi",
+"translation": "name"
+},
+{
+"no": 131,
+"word": "哪",
+"pinyin": "nǎ",
+"translation": "which"
+},
+{
+"no": 132,
+"word": "哪个",
+"pinyin": "nǎge",
+"translation": "which one"
+},
+{
+"no": 133,
+"word": "哪里",
+"pinyin": "nǎlǐ",
+"translation": "where"
+},
+{
+"no": 134,
+"word": "哪儿",
+"pinyin": "nǎr",
+"translation": "where"
+},
+{
+"no": 135,
+"word": "哪些",
+"pinyin": "nǎxiē",
+"translation": "which ones"
+},
+{
+"no": 136,
+"word": "那",
+"pinyin": "nà",
+"translation": "that; (then)"
+},
+{
+"no": 137,
+"word": "那边",
+"pinyin": "nàbiān",
+"translation": "over there"
+},
+{
+"no": 138,
+"word": "那个",
+"pinyin": "nàge",
+"translation": "that one"
+},
+{
+"no": 139,
+"word": "那里",
+"pinyin": "nàlǐ",
+"translation": "there"
+},
+{
+"no": 140,
+"word": "那儿",
+"pinyin": "nàr",
+"translation": "there"
+},
+{
+"no": 141,
+"word": "那些",
+"pinyin": "nàxiē",
+"translation": "those"
+},
+{
+"no": 142,
+"word": "男",
+"pinyin": "nán",
+"translation": "male"
+},
+{
+"no": 143,
+"word": "男朋友",
+"pinyin": "nánpéngyou",
+"translation": "boyfriend"
+},
+{
+"no": 144,
+"word": "呢",
+"pinyin": "ne",
+"translation": "question or continuation particle"
+},
+{
+"no": 145,
+"word": "能",
+"pinyin": "néng",
+"translation": "can, be able to"
+},
+{
+"no": 146,
+"word": "你",
+"pinyin": "nǐ",
+"translation": "you"
+},
+{
+"no": 147,
+"word": "你好",
+"pinyin": "nǐ hǎo",
+"translation": "hello"
+},
+{
+"no": 148,
+"word": "你们",
+"pinyin": "nǐmen",
+"translation": "you plural"
+},
+{
+"no": 149,
+"word": "年",
+"pinyin": "nián",
+"translation": "year; measure word for years"
+},
+{
+"no": 150,
+"word": "您",
+"pinyin": "nín",
+"translation": "you"
+},
+{
+"no": 151,
+"word": "牛奶",
+"pinyin": "niúnǎi",
+"translation": "milk"
+},
+{
+"no": 152,
+"word": "女",
+"pinyin": "nǚ",
+"translation": "female"
+},
+{
+"no": 153,
+"word": "女儿",
+"pinyin": "nǚ’ér",
+"translation": "daughter"
+},
+{
+"no": 154,
+"word": "女朋友",
+"pinyin": "nǚpéngyou",
+"translation": "girlfriend"
+},
+{
+"no": 155,
+"word": "女士",
+"pinyin": "nǚshì",
+"translation": "lady, Ms."
+},
+{
+"no": 156,
+"word": "朋友",
+"pinyin": "péngyou",
+"translation": "friend"
+},
+{
+"no": 157,
+"word": "便宜",
+"pinyin": "piányi",
+"translation": "cheap"
+},
+{
+"no": 158,
+"word": "漂亮",
+"pinyin": "piàoliang",
+"translation": "beautiful"
+},
+{
+"no": 159,
+"word": "苹果",
+"pinyin": "píngguǒ",
+"translation": "apple"
+},
+{
+"no": 160,
+"word": "七",
+"pinyin": "qī",
+"translation": "seven"
+},
+{
+"no": 161,
+"word": "起床",
+"pinyin": "qǐchuáng",
+"translation": "to get up"
+},
+{
+"no": 162,
+"word": "千",
+"pinyin": "qiān",
+"translation": "thousand"
+},
+{
+"no": 163,
+"word": "前",
+"pinyin": "qián",
+"translation": "front, before"
+},
+{
+"no": 164,
+"word": "钱",
+"pinyin": "qián",
+"translation": "money"
+},
+{
+"no": 165,
+"word": "请",
+"pinyin": "qǐng",
+"translation": "please"
+},
+{
+"no": 166,
+"word": "请问",
+"pinyin": "qǐngwèn",
+"translation": "may I ask"
+},
+{
+"no": 167,
+"word": "去",
+"pinyin": "qù",
+"translation": "to go"
+},
+{
+"no": 168,
+"word": "去年",
+"pinyin": "qùnián",
+"translation": "last year"
+},
+{
+"no": 169,
+"word": "热",
+"pinyin": "rè",
+"translation": "hot"
+},
+{
+"no": 170,
+"word": "人",
+"pinyin": "rén",
+"translation": "person"
+},
+{
+"no": 171,
+"word": "认识",
+"pinyin": "rènshi",
+"translation": "to know, to recognize"
+},
+{
+"no": 172,
+"word": "日",
+"pinyin": "rì",
+"translation": "measure word for days; (sun)"
+},
+{
+"no": 173,
+"word": "三",
+"pinyin": "sān",
+"translation": "three"
+},
+{
+"no": 174,
+"word": "商店",
+"pinyin": "shāngdiàn",
+"translation": "store, shop"
+},
+{
+"no": 175,
+"word": "上",
+"pinyin": "shàng",
+"translation": "up, above; to go up"
+},
+{
+"no": 176,
+"word": "上班",
+"pinyin": "shàngbān",
+"translation": "to go to work"
+},
+{
+"no": 177,
+"word": "上课",
+"pinyin": "shàngkè",
+"translation": "to attend class"
+},
+{
+"no": 178,
+"word": "上午",
+"pinyin": "shàngwǔ",
+"translation": "morning"
+},
+{
+"no": 179,
+"word": "上学",
+"pinyin": "shàngxué",
+"translation": "to go to school"
+},
+{
+"no": 180,
+"word": "少",
+"pinyin": "shǎo",
+"translation": "few, little; to lack"
+},
+{
+"no": 181,
+"word": "谁",
+"pinyin": "shéi/shuí",
+"translation": "who"
+},
+{
+"no": 182,
+"word": "什么",
+"pinyin": "shénme",
+"translation": "what"
+},
+{
+"no": 183,
+"word": "生病",
+"pinyin": "shēngbìng",
+"translation": "to get sick"
+},
+{
+"no": 184,
+"word": "十",
+"pinyin": "shí",
+"translation": "ten"
+},
+{
+"no": 185,
+"word": "时候",
+"pinyin": "shíhou",
+"translation": "moment, time"
+},
+{
+"no": 186,
+"word": "时间",
+"pinyin": "shíjiān",
+"translation": "time"
+},
+{
+"no": 187,
+"word": "事",
+"pinyin": "shì",
+"translation": "matter, thing"
+},
+{
+"no": 188,
+"word": "是",
+"pinyin": "shì",
+"translation": "to be"
+},
+{
+"no": 189,
+"word": "手机",
+"pinyin": "shǒujī",
+"translation": "cell phone"
+},
+{
+"no": 190,
+"word": "书",
+"pinyin": "shū",
+"translation": "book"
+},
+{
+"no": 191,
+"word": "书店",
+"pinyin": "shūdiàn",
+"translation": "bookstore"
+},
+{
+"no": 192,
+"word": "水",
+"pinyin": "shuǐ",
+"translation": "water"
+},
+{
+"no": 193,
+"word": "水果",
+"pinyin": "shuǐguǒ",
+"translation": "fruit"
+},
+{
+"no": 194,
+"word": "睡",
+"pinyin": "shuì",
+"translation": "to sleep"
+},
+{
+"no": 195,
+"word": "睡觉",
+"pinyin": "shuìjiào",
+"translation": "to sleep"
+},
+{
+"no": 196,
+"word": "说",
+"pinyin": "shuō",
+"translation": "to speak, to say"
+},
+{
+"no": 197,
+"word": "说话",
+"pinyin": "shuōhuà",
+"translation": "to talk"
+},
+{
+"no": 198,
+"word": "四",
+"pinyin": "sì",
+"translation": "four"
+},
+{
+"no": 199,
+"word": "岁",
+"pinyin": "suì",
+"translation": "measure word for age"
+},
+{
+"no": 200,
+"word": "他",
+"pinyin": "tā",
+"translation": "he, him"
+},
+{
+"no": 201,
+"word": "它",
+"pinyin": "tā",
+"translation": "it"
+},
+{
+"no": 202,
+"word": "她",
+"pinyin": "tā",
+"translation": "she"
+},
+{
+"no": 203,
+"word": "他们",
+"pinyin": "tāmen",
+"translation": "they"
+},
+{
+"no": 204,
+"word": "它们",
+"pinyin": "tāmen",
+"translation": "they"
+},
+{
+"no": 205,
+"word": "她们",
+"pinyin": "tāmen",
+"translation": "they"
+},
+{
+"no": 206,
+"word": "太",
+"pinyin": "tài",
+"translation": "too, extremely"
+},
+{
+"no": 207,
+"word": "天",
+"pinyin": "tiān",
+"translation": "day; measure word for days"
+},
+{
+"no": 208,
+"word": "天气",
+"pinyin": "tiānqì",
+"translation": "weather"
+},
+{
+"no": 209,
+"word": "听",
+"pinyin": "tīng",
+"translation": "to listen"
+},
+{
+"no": 210,
+"word": "听见",
+"pinyin": "tīngjiàn",
+"translation": "to hear"
+},
+{
+"no": 211,
+"word": "同学",
+"pinyin": "tóngxué",
+"translation": "classmate"
+},
+{
+"no": 212,
+"word": "外",
+"pinyin": "wài",
+"translation": "outside, exterior"
+},
+{
+"no": 213,
+"word": "外边",
+"pinyin": "wàibian",
+"translation": "outside"
+},
+{
+"no": 214,
+"word": "玩",
+"pinyin": "wán",
+"translation": "to play"
+},
+{
+"no": 215,
+"word": "晚",
+"pinyin": "wǎn",
+"translation": "late"
+},
+{
+"no": 216,
+"word": "晚饭",
+"pinyin": "wǎnfàn",
+"translation": "dinner"
+},
+{
+"no": 217,
+"word": "晚上",
+"pinyin": "wǎnshang",
+"translation": "evening"
+},
+{
+"no": 218,
+"word": "喂",
+"pinyin": "wèi",
+"translation": "hello (when answering the phone)"
+},
+{
+"no": 219,
+"word": "问",
+"pinyin": "wèn",
+"translation": "to ask"
+},
+{
+"no": 220,
+"word": "问题",
+"pinyin": "wèntí",
+"translation": "question"
+},
+{
+"no": 221,
+"word": "我",
+"pinyin": "wǒ",
+"translation": "I"
+},
+{
+"no": 222,
+"word": "我们",
+"pinyin": "wǒmen",
+"translation": "we"
+},
+{
+"no": 223,
+"word": "五",
+"pinyin": "wǔ",
+"translation": "five"
+},
+{
+"no": 224,
+"word": "午饭",
+"pinyin": "wǔfàn",
+"translation": "lunch"
+},
+{
+"no": 225,
+"word": "喜欢",
+"pinyin": "xǐhuan",
+"translation": "to like"
+},
+{
+"no": 226,
+"word": "下",
+"pinyin": "xià",
+"translation": "down, below; to go down; measure word for times"
+},
+{
+"no": 227,
+"word": "下雨",
+"pinyin": "xià yǔ",
+"translation": "to rain"
+},
+{
+"no": 228,
+"word": "下班",
+"pinyin": "xiàbān",
+"translation": "to get off work"
+},
+{
+"no": 229,
+"word": "下课",
+"pinyin": "xiàkè",
+"translation": "to finish class"
+},
+{
+"no": 230,
+"word": "下午",
+"pinyin": "xiàwǔ",
+"translation": "afternoon"
+},
+{
+"no": 231,
+"word": "先生",
+"pinyin": "xiānsheng",
+"translation": "Mr., husband"
+},
+{
+"no": 232,
+"word": "现在",
+"pinyin": "xiànzài",
+"translation": "now"
+},
+{
+"no": 233,
+"word": "想",
+"pinyin": "xiǎng",
+"translation": "to think; to want"
+},
+{
+"no": 234,
+"word": "小",
+"pinyin": "xiǎo",
+"translation": "small; prefix indicating small size or endearment"
+},
+{
+"no": 235,
+"word": "小朋友",
+"pinyin": "xiǎopéngyǒu",
+"translation": "little friend, child"
+},
+{
+"no": 236,
+"word": "小时",
+"pinyin": "xiǎoshí",
+"translation": "hour"
+},
+{
+"no": 237,
+"word": "小学",
+"pinyin": "xiǎoxué",
+"translation": "primary school"
+},
+{
+"no": 238,
+"word": "小学生",
+"pinyin": "xiǎoxuéshēng",
+"translation": "primary school student"
+},
+{
+"no": 239,
+"word": "些",
+"pinyin": "xiē",
+"translation": "measure word for an indefinite amount"
+},
+{
+"no": 240,
+"word": "写",
+"pinyin": "xiě",
+"translation": "to write"
+},
+{
+"no": 241,
+"word": "谢谢",
+"pinyin": "xièxie",
+"translation": "to thank"
+},
+{
+"no": 242,
+"word": "新",
+"pinyin": "xīn",
+"translation": "new"
+},
+{
+"no": 243,
+"word": "星期",
+"pinyin": "xīngqī",
+"translation": "week"
+},
+{
+"no": 244,
+"word": "星期日",
+"pinyin": "xīngqīrì",
+"translation": "Sunday"
+},
+{
+"no": 245,
+"word": "星期天",
+"pinyin": "xīngqītiān",
+"translation": "Sunday"
+},
+{
+"no": 246,
+"word": "休息",
+"pinyin": "xiūxi",
+"translation": "to rest"
+},
+{
+"no": 247,
+"word": "学",
+"pinyin": "xué",
+"translation": "to learn, to study"
+},
+{
+"no": 248,
+"word": "学生",
+"pinyin": "xuéshēng",
+"translation": "student"
+},
+{
+"no": 249,
+"word": "学习",
+"pinyin": "xuéxí",
+"translation": "to study"
+},
+{
+"no": 250,
+"word": "学校",
+"pinyin": "xuéxiào",
+"translation": "school"
+},
+{
+"no": 251,
+"word": "雪",
+"pinyin": "xuě",
+"translation": "snow"
+},
+{
+"no": 252,
+"word": "要",
+"pinyin": "yào",
+"translation": "to want, to need"
+},
+{
+"no": 253,
+"word": "也",
+"pinyin": "yě",
+"translation": "also, too"
+},
+{
+"no": 254,
+"word": "一",
+"pinyin": "yī",
+"translation": "one"
+},
+{
+"no": 255,
+"word": "衣服",
+"pinyin": "yīfu",
+"translation": "clothes"
+},
+{
+"no": 256,
+"word": "医生",
+"pinyin": "yīshēng",
+"translation": "doctor"
+},
+{
+"no": 257,
+"word": "医院",
+"pinyin": "yīyuàn",
+"translation": "hospital"
+},
+{
+"no": 258,
+"word": "一半",
+"pinyin": "yíbàn",
+"translation": "half"
+},
+{
+"no": 259,
+"word": "一下",
+"pinyin": "yíxià",
+"translation": "once, a little; (in a short while)"
+},
+{
+"no": 260,
+"word": "椅子",
+"pinyin": "yǐzi",
+"translation": "chair"
+},
+{
+"no": 261,
+"word": "一点儿",
+"pinyin": "yìdiǎnr",
+"translation": "a little, a bit"
+},
+{
+"no": 262,
+"word": "一些",
+"pinyin": "yìxiē",
+"translation": "some, a few"
+},
+{
+"no": 263,
+"word": "有",
+"pinyin": "yǒu",
+"translation": "to have, to exist"
+},
+{
+"no": 264,
+"word": "有的",
+"pinyin": "yǒude",
+"translation": "some of them"
+},
+{
+"no": 265,
+"word": "有点儿",
+"pinyin": "yǒudiǎnr",
+"translation": "a little, slightly"
+},
+{
+"no": 266,
+"word": "有些",
+"pinyin": "yǒuxiē",
+"translation": "some, some of; (somewhat, rather)"
+},
+{
+"no": 267,
+"word": "雨",
+"pinyin": "yǔ",
+"translation": "rain"
+},
+{
+"no": 268,
+"word": "元",
+"pinyin": "yuán",
+"translation": "yuan"
+},
+{
+"no": 269,
+"word": "月",
+"pinyin": "yuè",
+"translation": "month; moon"
+},
+{
+"no": 270,
+"word": "再",
+"pinyin": "zài",
+"translation": "again, then"
+},
+{
+"no": 271,
+"word": "在",
+"pinyin": "zài",
+"translation": "to be at; at; in the middle of"
+},
+{
+"no": 272,
+"word": "再见",
+"pinyin": "zàijiàn",
+"translation": "goodbye"
+},
+{
+"no": 273,
+"word": "早",
+"pinyin": "zǎo",
+"translation": "early"
+},
+{
+"no": 274,
+"word": "早饭",
+"pinyin": "zǎofàn",
+"translation": "breakfast"
+},
+{
+"no": 275,
+"word": "早上",
+"pinyin": "zǎoshang",
+"translation": "morning"
+},
+{
+"no": 276,
+"word": "怎么",
+"pinyin": "zěnme",
+"translation": "how"
+},
+{
+"no": 277,
+"word": "怎么样",
+"pinyin": "zěnmeyàng",
+"translation": "how about, what do you think"
+},
+{
+"no": 278,
+"word": "找",
+"pinyin": "zhǎo",
+"translation": "to look for"
+},
+{
+"no": 279,
+"word": "这",
+"pinyin": "zhè",
+"translation": "this"
+},
+{
+"no": 280,
+"word": "这边",
+"pinyin": "zhèbiān",
+"translation": "here"
+},
+{
+"no": 281,
+"word": "这个",
+"pinyin": "zhège",
+"translation": "this one"
+},
+{
+"no": 282,
+"word": "这里",
+"pinyin": "zhèlǐ",
+"translation": "here"
+},
+{
+"no": 283,
+"word": "这儿",
+"pinyin": "zhèr",
+"translation": "here"
+},
+{
+"no": 284,
+"word": "这些",
+"pinyin": "zhèxiē",
+"translation": "these"
+},
+{
+"no": 285,
+"word": "真",
+"pinyin": "zhēn",
+"translation": "really; (true)"
+},
+{
+"no": 286,
+"word": "正在",
+"pinyin": "zhèngzài",
+"translation": "in the process of"
+},
+{
+"no": 287,
+"word": "只",
+"pinyin": "zhī",
+"translation": "measure word for animals, one of a pair"
+},
+{
+"no": 288,
+"word": "知道",
+"pinyin": "zhīdào",
+"translation": "to know"
+},
+{
+"no": 289,
+"word": "中国",
+"pinyin": "Zhōngguó",
+"translation": "China"
+},
+{
+"no": 290,
+"word": "中文",
+"pinyin": "Zhōngwén",
+"translation": "Chinese language"
+},
+{
+"no": 291,
+"word": "中午",
+"pinyin": "zhōngwǔ",
+"translation": "noon"
+},
+{
+"no": 292,
+"word": "中学",
+"pinyin": "zhōngxué",
+"translation": "middle school"
+},
+{
+"no": 293,
+"word": "中学生",
+"pinyin": "zhōngxuéshēng",
+"translation": "middle school student"
+},
+{
+"no": 294,
+"word": "住",
+"pinyin": "zhù",
+"translation": "to live, to reside"
+},
+{
+"no": 295,
+"word": "桌子",
+"pinyin": "zhuōzi",
+"translation": "table, desk"
+},
+{
+"no": 296,
+"word": "字",
+"pinyin": "zì",
+"translation": "character, script"
+},
+{
+"no": 297,
+"word": "昨天",
+"pinyin": "zuótiān",
+"translation": "yesterday"
+},
+{
+"no": 298,
+"word": "坐",
+"pinyin": "zuò",
+"translation": "to sit"
+},
+{
+"no": 299,
+"word": "做",
+"pinyin": "zuò",
+"translation": "to do, to make"
+},
+{
+"no": 300,
+"word": "做饭",
+"pinyin": "zuò fàn",
+"translation": "to cook"
+}
+]
+}
