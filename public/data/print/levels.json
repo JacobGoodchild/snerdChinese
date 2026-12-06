@@ -1,3 +1,5 @@
 [
-  { "level": 1, "title": "HSK 1", "words": 300, "file": "hsk1.json" }
+  { "level": 1, "title": "HSK 1", "words": 300, "file": "hsk1.json" },
+  { "level": 2, "title": "HSK 2", "words": 200, "file": "hsk2.json" },
+  { "level": 3, "title": "HSK 3", "words": 500, "file": "hsk3.json" }
 ]

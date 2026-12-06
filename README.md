@@ -34,7 +34,7 @@ Progress is saved in your browser (`localStorage`). Use **export / import** in t
 
 The **print** link in the header opens printable, black-and-white A4 vocabulary sheets (50 words per page). Open a level and press Ctrl+P / ⌘+P.
 
-Word lists live in `public/data/print/` (`hsk1.json`, plus `levels.json` listing what's available). To add another level, add `hsk<N>.json` in the same shape and a line in `levels.json`. HSK 1 comes from [Mandarin Bean's New HSK 1 Word List](https://mandarinbean.com/new-hsk-1-word-list/) (2025 HSK 3.0 syllabus).
+Word lists live in `public/data/print/` (`hsk1.json`–`hsk3.json`, plus `levels.json` listing what's available). To add another level, add `hsk<N>.json` in the same shape and a line in `levels.json`. HSK 1–3 come from Mandarin Bean's [New HSK 1](https://mandarinbean.com/new-hsk-1-word-list/), [New HSK 2](https://mandarinbean.com/new-hsk-2-word-list/) and [New HSK 3](https://mandarinbean.com/new-hsk-3-word-list/) word lists (2025 HSK 3.0 syllabus).
 
 ## Development
 
